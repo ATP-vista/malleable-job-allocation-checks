@@ -1,0 +1,27 @@
+duration saving 1/4 extra core time 1/2
+a 20 demand interval 20 30 mix 1 counts 0 15 integer 3/4 real 2 price 1/4 time 3/4
+n 16 counts at half price 2 14 used 30
+n 14 counts at half price 0 14 used 28
+hazards 15 16 21 20 62/3 24
+E N 15.8653228826  J 0.7932661441  gap 0.0432661441  rounded 0.793 0.043
+Truncated calculation, remove tail beyond d 0.7888688482044959
+a 24 demand interval 24 36 mix 1/2 counts 12 9 integer 7/8 real 3/2 price 4/9 time 5/6
+n 22 counts at half price 14 8 used 30
+n 20 counts at half price 10 10 used 30
+hazards 15 16 21 20 62/3 24
+E N 21.6011352601  J 0.9000473025  gap 0.0250473025  rounded 0.900 0.025
+Truncated calculation, remove tail beyond d 0.8494281263806184
+Test-price example: demand 32 excess 2 shortfall 1 remaining 1
+s(4) 9/5 slope 7/30 q 7/26 m 15/13 J* 55/78 loads 9/10 4/3
+charges {0: Fraction(1, 1), 1: Fraction(3, 26), 2: Fraction(0, 1), 4: Fraction(0, 1)} idle 7/26 gap coefficients 35/78 5/26 saving 4/7
+best two-job fit 3/26 (1, 4)
+marked mean 3/1000 fast marked 1/600 unmarked lower 1791/2000 usage floor fraction 49/50
+Margins: lower copy cut 23/25 displacement 1/50 2N/d ceiling 24/25 4N/d floor 6/5 pair count at least d times 1/10 plus 1/2
+s(4) 8/5 slope 2/15 q 1/8 m 15/16 J* 35/48 loads 9/10 3/2
+charges {0: Fraction(1, 1), 1: Fraction(3, 16), 2: Fraction(0, 1), 4: Fraction(0, 1)} idle 1/8 gap coefficients 5/24 5/16 saving -1/2
+best two-job fit 1/8 (2, 2)
+Odd fit equivalence checked through 101 cores.
+Long-job example: d = X, duration / (1+3X/d)
+10 11/8
+100 101/8
+1000 1001/8

@@ -1,0 +1,13 @@
+All integer widths, maximizing total speed versus the corresponding relaxation
+  d=30, arrivals=20, relaxed=3/4, J=0.793266144, gap=0.0432661441, mean jobs=15.8653229
+  d=30, arrivals=24, relaxed=7/8, J=0.900047303, gap=0.0250473025, mean jobs=21.6011353
+  d=60, arrivals=40, relaxed=3/4, J=0.778883904, gap=0.0288839038, mean jobs=31.1553562
+  d=60, arrivals=48, relaxed=7/8, J=0.879492148, gap=0.00449214828, mean jobs=42.2156231
+  d=120, arrivals=80, relaxed=3/4, J=0.770094109, gap=0.0200941089, mean jobs=61.6075287
+  d=120, arrivals=96, relaxed=7/8, J=0.875476077, gap=0.000476077353, mean jobs=84.0457034
+Widths 1, 2, 4. The optimal packing here is a hidden-exponential control.
+  d=30, aggregate excess for price priority=0.433610205, for best packing=0.433610205, fraction saved=0
+  d=31, aggregate excess for price priority=0.584793509, for best packing=0.503381867, fraction saved=0.139214339
+  d=119, aggregate excess for price priority=0.453868038, for best packing=0.325289228, fraction saved=0.283295583
+  d=120, aggregate excess for price priority=0.225252524, for best packing=0.225252524, fraction saved=0
+  d=301, aggregate excess for price priority=0.347922085, for best packing=0.201937794, fraction saved=0.419589033
